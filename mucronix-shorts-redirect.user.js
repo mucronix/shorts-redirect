@@ -5,13 +5,13 @@
 // @name:de      Mucronix Shorts Redirect – Shorts im normalen YouTube-Player
 // @namespace    https://mucronix.com/
 // @version      2.0.0
-// @description  Opens YouTube Shorts in the regular YouTube player: seek bar, speed, quality, full screen. No reload loop.
+// @description  Opens YouTube Shorts in the normal YouTube player: seek bar, speed, quality, full screen. No reload loop.
 // @description:ru  Открывает YouTube Shorts в обычном плеере: перемотка, скорость, качество, полный экран. Без бесконечной перезагрузки.
 // @description:uk  Відкриває YouTube Shorts у звичайному плеєрі: перемотування, швидкість, якість, повний екран. Без нескінченного перезавантаження.
 // @description:de  Öffnet YouTube Shorts im normalen Player: Spulen, Geschwindigkeit, Qualität, Vollbild. Ohne Endlosschleife.
 // @author       Mucronix
 // @license      MIT
-// @homepageURL  https://mucronix.com/
+// @homepageURL  https://mucronix.com/products/scripts/mucronix-shorts-redirect
 // @supportURL   https://github.com/mucronix/shorts-redirect/issues
 // @updateURL    https://raw.githubusercontent.com/mucronix/shorts-redirect/main/mucronix-shorts-redirect.user.js
 // @downloadURL  https://raw.githubusercontent.com/mucronix/shorts-redirect/main/mucronix-shorts-redirect.user.js
@@ -23,7 +23,7 @@
 // ==/UserScript==
 
 /*
- * There are two ways to open a Short in the regular player:
+ * There are two ways to open a Short in the normal player:
  *
  * 1. Page load: replace /shorts/ID with /watch?v=ID. Used when a Short is opened
  *    directly (a link from another site, a new tab).
@@ -184,7 +184,7 @@
 
     // ---------- When to act ----------
 
-    // We are on a Short: open it in the regular player
+    // We are on a Short: open it in the normal player
     function leaveShort() {
         const short = parseShort(location.href);
         if (!short || gaveUp.has(short.id) || !appIsIdle()) return;
@@ -194,7 +194,7 @@
             if (parseShort(location.href)?.id !== short.id) return; // the viewer has moved on
             if (loadWatchPage(short)) return;
             gaveUp.add(short.id);
-            console.info(LOG, 'YouTube did not open this video in the regular player:', short.id);
+            console.info(LOG, 'YouTube did not open this video in the normal player:', short.id);
         });
     }
 

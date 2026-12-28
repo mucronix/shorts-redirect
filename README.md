@@ -2,19 +2,19 @@
 
 # Mucronix Shorts Redirect for YouTube
 
-A small userscript that opens YouTube Shorts in the regular YouTube player, with the seek bar, speed, quality, subtitles and full screen.
+A small userscript that opens YouTube Shorts in the normal YouTube player, with the seek bar, speed, quality, subtitles and full screen.
 
 **[Install the script](https://raw.githubusercontent.com/mucronix/shorts-redirect/main/mucronix-shorts-redirect.user.js)** (you need a userscript manager first, see below)
 
-[Русский](#русский)
+[Product page](https://mucronix.com/products/scripts/mucronix-shorts-redirect) · [Documentation](https://mucronix.com/docs/mucronix-shorts-redirect) · [Русский](#русский)
 
 ## Why another one
 
-Since December 2026 YouTube sends some viewers from the regular player straight back to Shorts. Scripts that only rewrite the address then reload the page again and again. This script notices the return and opens the video through YouTube's own in-page navigation instead.
+Since December 2026 YouTube sends some viewers from the normal player straight back to Shorts. Scripts that only rewrite the address then reload the page again and again. This script notices the return and opens the video through YouTube's own in-page navigation instead.
 
 ## What it does
 
-- Opens a Short in the regular player when you click it on YouTube, without reloading the page.
+- Opens a Short in the normal player when you click it on YouTube, without reloading the page.
 - Does the same for direct links: from another site, a messenger or a new tab.
 - Keeps the start time (`?t=`) of the link.
 - Keeps the Back button working.
@@ -33,7 +33,7 @@ Turn off other Shorts redirect scripts and extensions: two of them at once get i
 
 ## Good to know
 
-- If YouTube returns you to Shorts, a direct link may show the Shorts player for a moment before the regular one opens.
+- If YouTube returns you to Shorts, a direct link may show the Shorts player for a moment before the normal one opens.
 - A vertical video stays vertical. Full screen makes it as tall as your screen, with empty space at the sides.
 - It works in the browser only, not in the YouTube app.
 - The script relies on how YouTube works inside, and YouTube can change that at any time. If it stops working, please [open an issue](https://github.com/mucronix/shorts-redirect/issues).
